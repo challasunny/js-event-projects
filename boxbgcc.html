@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #d1{
+            width: 200px;
+            height: 200px;
+            border: 2px solid;
+            background-color: aliceblue;
+        }
+    </style>
+</head>
+<body>
+    <div id="d1"></div>
+    <button onclick="abc('red')">red</button>
+    <button onclick="abc('green')">green</button>
+    <button onclick="abc('blue')">blue</button>
+    <button onclick="abc('black')">black</button>
+    <script>
+        function abc(c){
+            var x=document.getElementById("d1")
+            x.style.background=c;
+        }
+    </script>
+</body>
+</html>

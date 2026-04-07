@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        button{
+            background-color: orange;
+        }
+    </style>
+</head>
+<body>
+    <button onclick="boo()">Toggle</button>
+    <span id="d1"></span>
+    <!-- <span id="d1">false</span> -->
+     <script>
+         var a = false;
+         document.getElementById("d1").innerText=a;
+        function boo(){
+        a = !a;
+        document.getElementById("d1").innerText=a;
+        }
+     </script>
+</body>
+</html>

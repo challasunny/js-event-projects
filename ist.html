@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="d1">00:00:00</div>
+    <button onclick="abc()">Show IST</button>
+    <script>
+        function abc(){
+            setInterval (function(){
+             var a=new Date();
+        document.getElementById("d1").innerText=a.getHours()+":"+a.getMinutes()+":"+a.getSeconds();
+        },1000)
+        }
+
+    </script>
+</body>
+</html>
